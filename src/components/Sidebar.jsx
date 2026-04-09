@@ -1,17 +1,5 @@
-
 import SidebarItem from "./SidebarItem"
-import {
-    Home,
-    User,
-    Code,
-    Briefcase,
-    Layers,
-    Trophy,
-    FileText,
-    Mail,
-    Settings,
-    X
-} from "lucide-react";
+import { Briefcase, Code, FileText, Home, Layers, Mail, Menu, Settings, Trophy, User, X } from "lucide-react";
 
 const menu = [
     { icon: <Home size={18} />, label: "Hero", to: "/" },
@@ -33,13 +21,14 @@ const Sidebar = ({ open, setOpen }) => {
                 <div className="flex items-center justify-between mb-8 ml-3">
                     {open && (
                         <h1 className="text-xl font-semibold text-black dark:text-white">
-                            SV Console
+                            Sections
                         </h1>
                     )}
 
                     <button
                         onClick={() => setOpen(!open)}
                         className="text-black dark:text-white"
+                        style={{ cursor: "pointer" }}
                     >
                         {open ? <X size={20} /> : <Menu size={20} />}
                     </button>
